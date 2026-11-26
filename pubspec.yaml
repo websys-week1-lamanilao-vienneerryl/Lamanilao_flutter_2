@@ -1,0 +1,31 @@
+name: pulse_social
+description: "Pulse Social - connect with your community."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.10.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_screenutil: ^5.9.3
+  material_ui: ^1.11.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  assets:
+    - assents/icons/
+    - assents/images/
+  fonts:
+    - family: Klavika
+      fonts:
+        - asset: assents/fonts/Klavika-Regular.ttf
+    - family: Frutiger
+      fonts:
+        - asset: assents/fonts/FrutigerLTStd-Roman.ttf
+  uses-material-design: true
