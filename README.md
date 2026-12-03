@@ -1,8 +1,8 @@
-# flutter1
 
-I manage posts by making sure that the content and images are displayed properly. I also use notifications to inform users about new updates and activities so they can easily stay informed.
 
-I accomplished the enhancements by adding new features and improving the existing functions of the system. I tested the changes to make sure everything worked properly and provided a better user experience.
+In this activity, I integrated different widgets into another screen by using Flutter navigation and reusable widgets. I customized the profile name, followers, and following numbers. I also added the About and Photos tabs and reused the newsfeed card widget to display posts on the profile screen. I used GridView to display photos in an organized layout.
 
-One challenge I encountered was making the posts and notifications work correctly. I addressed this by checking my code, fixing errors, and testing the system until everything worked as expected. Overall, this activity helped me improve my programming skills and knowledge.
+One of the challenges I encountered was displaying images from assets and network sources. Sometimes images would not appear because the image path or URL was empty or incorrect. To solve this, I added conditional statements and fallback images so the application could still display properly even when an image was unavailable.
+
+Overall, this activity helped me understand how to reuse widgets, connect different screens, and organize the user interface in Flutter. I also learned how to handle images properly and make the application more organized and user-friendly.
 
