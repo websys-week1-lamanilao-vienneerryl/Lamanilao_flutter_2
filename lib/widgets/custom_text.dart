@@ -7,7 +7,6 @@ class CustomText extends StatelessWidget {
   final FontWeight fontWeight;
   final TextAlign textAlign;
   final double letterSpacing;
-  final String fontFamily;
   final FontStyle fontStyle;
 
   const CustomText({
@@ -18,7 +17,6 @@ class CustomText extends StatelessWidget {
     this.fontWeight = FontWeight.normal,
     this.textAlign = TextAlign.left,
     this.letterSpacing = 0,
-    this.fontFamily = 'Frutiger',
     this.fontStyle = FontStyle.normal,
   });
 
@@ -32,7 +30,6 @@ class CustomText extends StatelessWidget {
         color: color,
         fontWeight: fontWeight,
         letterSpacing: letterSpacing,
-        fontFamily: fontFamily,
         fontStyle: fontStyle,
       ),
     );

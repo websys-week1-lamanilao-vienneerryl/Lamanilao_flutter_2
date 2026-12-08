@@ -1,9 +1,9 @@
 import 'package:material_ui/material_ui.dart';
 
-import '../widgets/newsfeed_card.dart';
+import '../widgets/post_card.dart';
 
-class NewsfeedScreen extends StatelessWidget {
-  const NewsfeedScreen({super.key, this.posts});
+class PostCardScreen extends StatelessWidget {
+  const PostCardScreen({super.key, this.posts});
 
   final List<FeedPost>? posts;
 
@@ -13,7 +13,7 @@ class NewsfeedScreen extends StatelessWidget {
       userName: 'Goofie love',
       postContent: 'Goofie what to love you',
       createdAt: DateTime.now().subtract(const Duration(hours: 2)),
-      numOfLikes: 10,
+      numOfLikes: 200,
     ),
     FeedPost(
       id: 'goofie-cuteee',
@@ -28,7 +28,7 @@ class NewsfeedScreen extends StatelessWidget {
       userName: 'Goofie-Cuteee',
       postContent: 'A little progress each day adds up to big results.',
       createdAt: DateTime.now().subtract(const Duration(days: 1)),
-      numOfLikes: 128,
+      numOfLikes: 200,
       imageAsset: 'assents/images/daily_reminder.jpg',
     ),
   ];
@@ -41,14 +41,17 @@ class NewsfeedScreen extends StatelessWidget {
       itemCount: feedPosts.length,
       itemBuilder: (context, index) {
         final post = feedPosts[index];
-        return NewsfeedCard(
+        return PostCard(
           key: ValueKey(post.id),
           userName: post.userName,
           postContent: post.postContent,
           date: _formatPostDate(post.createdAt),
           numOfLikes: post.numOfLikes,
-          hasImage: post.imageAsset != null || post.hasImagePlaceholder,
+          hasImage: post.hasImagePlaceholder,
           imageAsset: post.imageAsset,
+          imageUrl: post.imageUrl,
+          avatarAsset: post.avatarAsset,
+          avatarUrl: post.avatarUrl,
         );
       },
     );
@@ -85,6 +88,9 @@ class FeedPost {
     required this.createdAt,
     required this.numOfLikes,
     this.imageAsset,
+    this.imageUrl,
+    this.avatarAsset,
+    this.avatarUrl,
     this.hasImagePlaceholder = false,
   });
 
@@ -94,5 +100,8 @@ class FeedPost {
   final DateTime createdAt;
   final int numOfLikes;
   final String? imageAsset;
+  final String? imageUrl;
+  final String? avatarAsset;
+  final String? avatarUrl;
   final bool hasImagePlaceholder;
 }

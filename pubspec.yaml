@@ -21,11 +21,4 @@ flutter:
   assets:
     - assents/icons/
     - assents/images/
-  fonts:
-    - family: Klavika
-      fonts:
-        - asset: assents/fonts/Klavika-Regular.ttf
-    - family: Frutiger
-      fonts:
-        - asset: assents/fonts/FrutigerLTStd-Roman.ttf
   uses-material-design: true

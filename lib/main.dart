@@ -3,7 +3,8 @@ import 'package:flutter_screenutil/flutter_screenutil.dart';
 
 import 'constants.dart';
 import 'screens/home.screen.dart';
-import 'screens/newsfeed_screen.dart';
+import 'screens/post_card.dart';
+import 'screens/profile_screen.dart';
 
 void main() {
   runApp(const MainApp());
@@ -36,8 +37,9 @@ class MainApp extends StatelessWidget {
           ),
           initialRoute: "/home",
           routes: {
-            "/newsfeed": (context) => const NewsfeedScreen(),
+            "/newsfeed": (context) => const PostCardScreen(),
             "/home": (context) => const HomeScreen(),
+            "/profile": (context) => const ProfileScreen(),
           },
         ); // MaterialApp
       },
